@@ -1,9 +1,3 @@
-Welcome to the rdf-delta wiki!
+# RDF Delta
 
-<div style="background:#e9fbe9">
-
-Empty
-
-Text
-
-</div>
+http://afs.github.io/rdf-delta
